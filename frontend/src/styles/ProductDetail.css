@@ -1,0 +1,27 @@
+.product-detail-container {
+  padding: 20px;
+}
+
+.product-detail-header {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.product-detail-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.product-detail-description {
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+.product-detail-price {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #333;
+}

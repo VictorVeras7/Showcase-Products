@@ -1,0 +1,31 @@
+.cart-container {
+  padding: 20px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  border-bottom: 1px solid #ccc;
+}
+
+.cart-item h3 {
+  font-size: 1.2rem;
+}
+
+.cart-item button {
+  background-color: red;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+.cart-item button:hover {
+  background-color: darkred;
+}
+
+.cart-summary {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
