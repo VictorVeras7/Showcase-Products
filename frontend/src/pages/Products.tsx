@@ -14,16 +14,46 @@ type Product = {
 
 export default function Products() {
   const [products, setProducts] = useState<Product[]>([])
+  const [search, setSearch] = useState('')
 
   useEffect(() => {
     api.get('products').then((res) => setProducts(res.data))
   }, [])
 
+  const normalizedSearch = search.trim().toLowerCase()
+  const filteredProducts = normalizedSearch
+    ? products.filter((product) => {
+        const name = product.name.toLowerCase()
+        const description = product.description.toLowerCase()
+        return (
+          name.includes(normalizedSearch) || description.includes(normalizedSearch)
+        )
+      })
+    : products
+
   return (
-    <div>
-      <h1>Our Products</h1>
+    <div className="products-page">
+      <div className="products-hero">
+        <h1 className="products-title">Our Products</h1>
+        <p className="products-subtitle">
+          Discover our curated collection of modern essentials
+        </p>
+      </div>
+      <div className="products-controls">
+        <input
+          className="products-search"
+          type="text"
+          placeholder="Search products..."
+          aria-label="Search products"
+          value={search}
+          onChange={(event) => setSearch(event.target.value)}
+        />
+        <select className="products-filter" aria-label="Filter products">
+          <option>All</option>
+        </select>
+      </div>
       <div className="product-list">
-        {products.map((product) => (
+        {filteredProducts.map((product) => (
           <ProductCard key={product.id} product={product} />
         ))}
       </div>

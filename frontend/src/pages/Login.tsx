@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom'
 import { useAuth } from '../contexts/AuthContext'
 import '../styles/styles.css'
 import '../styles/Login.css'
+import logo from '../assets/logo.svg'
 
 export default function Login() {
   const { login } = useAuth()
@@ -24,6 +25,7 @@ export default function Login() {
   return (
     <div className="login-container">
       <div className="login-box">
+        <img className="login-logo" src={logo} alt="Showcase logo" />
         <h2>Admin Login</h2>
         <p>Sign in to manage your products</p>
 
@@ -54,10 +56,6 @@ export default function Login() {
 
           <button type="submit">Sign In</button>
         </form>
-
-        <div className="demo-credentials">
-          <p>Demo credentials: Username: <strong>admin</strong>, Password: <strong>admin</strong></p>
-        </div>
       </div>
     </div>
   )
