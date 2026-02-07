@@ -43,8 +43,8 @@ export default function Products() {
         <input
           className="products-search"
           type="text"
-          placeholder="Search products..."
-          aria-label="Search products"
+          placeholder="Search..."
+          aria-label="Search"
           value={search}
           onChange={(event) => setSearch(event.target.value)}
         />
