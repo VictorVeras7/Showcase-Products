@@ -4,7 +4,7 @@ type CartItem = {
   id: number
   name: string
   description: string
-  price: number
+  price: number | string
   quantity: number
   image: string
 }
