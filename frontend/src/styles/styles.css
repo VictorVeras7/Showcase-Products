@@ -1,4 +1,4 @@
-/* Reset de estilos básicos */
+/* Base reset */
 * {
   margin: 0;
   padding: 0;
@@ -36,7 +36,7 @@ button {
   padding: 0 24px;
 }
 
-/* Estilos para a Navbar */
+/* Navbar */
 .navbar {
   background-color: #fff;
   border-bottom: 1px solid #e5e7eb;
@@ -116,7 +116,7 @@ button {
   height: 18px;
 }
 
-/* Estilos para os Botões */
+/* Buttons */
 .btn {
   background-color: #111827;
   color: white;
@@ -137,7 +137,7 @@ button {
   cursor: not-allowed;
 }
 
-/* Estilos da Tela de Login */
+/* Login layout */
 .login-container {
   display: flex;
   justify-content: center;
@@ -200,7 +200,7 @@ p {
   color: #777;
 }
 
-/* Estilos para o ProductCard */
+/* Product card */
 .product-card {
   background-color: #fff;
   border-radius: 16px;
