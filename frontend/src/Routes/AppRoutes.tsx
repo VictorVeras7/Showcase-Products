@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
+import { Routes, Route, Navigate } from 'react-router-dom'
 import { useAuth } from '../contexts/AuthContext'
 import Login from '../pages/Login'
 import Products from '../pages/Products'
@@ -14,21 +14,19 @@ function PrivateRoute({ children }: { children: JSX.Element }) {
 
 export default function AppRoutes() {
   return (
-    <BrowserRouter>
-      <Routes>
-        <Route path="/" element={<Products />} />
-        <Route path="/products/:id" element={<ProductDetail />} />
-        <Route path="/login" element={<Login />} />
-        <Route
-          path="/admin/products"
-          element={
-            <PrivateRoute>
-              <AdminProducts />
-            </PrivateRoute>
-          }
-        />
-        <Route path="/cart" element={<Cart />} />
-      </Routes>
-    </BrowserRouter>
+    <Routes>
+      <Route path="/" element={<Products />} />
+      <Route path="/products/:id" element={<ProductDetail />} />
+      <Route path="/login" element={<Login />} />
+      <Route
+        path="/admin/products"
+        element={
+          <PrivateRoute>
+            <AdminProducts />
+          </PrivateRoute>
+        }
+      />
+      <Route path="/cart" element={<Cart />} />
+    </Routes>
   )
 }
